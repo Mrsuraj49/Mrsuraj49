@@ -1,56 +1,71 @@
 <div align="center">
 
-# Hi there 👋, I'm Suraj Kuila
+# Hi there 👋 I'm Suraj Kuila
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Electronics+%26+Communication+Engineer;VLSI+%7C+ASIC+%7C+Semiconductor+Enthusiast;RTL+Design+%7C+Physical+Design;Analog+%26+RF+Circuit+Designer;Open+Source+Hardware+Learner" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Electronics+%26+Communication+Engineer;VLSI+%7C+ASIC+Designer;RTL+Design+%7C+Physical+Design;Analog+%26+RF+Circuit+Designer;Semiconductor+Technology+Enthusiast;AI+Hardware+Accelerator+Learner;IEEE+Volunteer;Future+Chip+Designer" />
 
-<img src="https://komarev.com/ghpvc/?username=Mrsuraj49&label=Profile+Views&color=0e75b6&style=flat" />
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Mrsuraj49&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-- 🎓 Electronics & Communication Engineering Undergraduate
-- 💻 Passionate about VLSI, ASIC Design and Semiconductor Technology
-- 🔬 Exploring RTL Design → Physical Design → GDSII Flow
-- 📡 Interested in Analog IC, RF & Microwave Circuit Design
-- 🤖 Learning AI Hardware Accelerators & NoC Architectures
-- 🏆 IEEE Volunteer
-- 📚 Preparing for GATE 2027
-- 🌏 Aspiring Researcher targeting international VLSI conferences
+```yaml
+Name: Suraj Kuila
+
+Education:
+  - B.Tech Electronics & Communication Engineering
+
+Interests:
+  - VLSI Design
+  - ASIC Design
+  - Semiconductor Technology
+  - RTL Design
+  - Physical Design
+  - Analog IC Design
+  - RF & Microwave Engineering
+  - FPGA Development
+  - AI Hardware Accelerators
+
+Current Goal:
+  - Publish research in international VLSI conferences
+```
 
 ---
 
-## 💻 Languages
+# 💻 Languages & Technologies
 
-<p align="left">
+<p align="center">
 
-<img src="https://skillicons.dev/icons?i=c,python,git,github,linux,vscode"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,bash,git,github,linux,ubuntu,vscode,vim"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Verilog-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SystemVerilog-E91E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Vivado-0066CC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cadence_Virtuoso-CC0000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Spectre_ADE-673AB7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Keysight_ADS-009688?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ansys_HFSS-FF9800?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OpenLane-43A047?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OpenROAD-3F51B5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Yosys-3949AB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Magic_VLSI-6D4C41?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Synopsys_ICC2-1565C0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge"/>
 
 </p>
 
 ---
 
-## ⚙️ Design Tools
-
-- Verilog
-- SystemVerilog
-- Vivado
-- Cadence Virtuoso
-- Spectre ADE
-- Synopsys ICC2
-- OpenLane
-- Yosys
-- OpenROAD
-- Magic VLSI
-- Keysight ADS
-- HFSS
-
----
-
-## 📈 GitHub Stats
+# 📊 GitHub Statistics
 
 <p align="center">
 
@@ -62,17 +77,7 @@
 
 ---
 
-## 📊 Most Used Languages
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrsuraj49&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## 📈 Contribution Graph
+# 📈 Contribution Graph
 
 <p align="center">
 
@@ -82,52 +87,81 @@
 
 ---
 
-## 🏆 GitHub Trophies
+# 🎯 Current Focus
+
+```text
+📌 RTL Design
+
+📌 ASIC Physical Design
+
+📌 Analog IC Design
+
+📌 RF & Microwave Circuits
+
+📌 FPGA Development
+
+📌 AI Hardware Accelerators
+
+📌 Semiconductor Research
+```
+
+---
+
+# 🎵 Spotify Now Playing
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Mrsuraj49&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
+[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_USER_ID&cover_image=true&theme=default&show_offline=false)](https://spotify-github-profile.kittinanx.com)
 
 </p>
 
 ---
 
-## 🔥 Current Focus
+# 💭 Quote of the Day
 
-```text
-📍 RTL Design
-📍 ASIC Physical Design
-📍 Analog & RF IC Design
-📍 FPGA Development
-📍 Semiconductor Research
-📍 AI Accelerators
-```
+<p align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+
+</p>
 
 ---
 
-## 🌟 Featured Projects
+# 🚀 Featured Projects
 
-- 🚀 ACE-ERCPAA Approximate Adder
-- 📡 2.4 GHz Low Noise Amplifier
-- ⚡ FPGA Secure Image Processing
-- 🔬 AI-Aware NoC Router
-- 🧠 Future VLSI Research Projects
+| Project | Description |
+|---------|-------------|
+| ⚡ ACE-ERCPAA | Adaptive Configurable Error-Aware Approximate Adder |
+| 📡 2.4 GHz LNA | Low Noise Amplifier using Keysight ADS |
+| 🔒 Secure Image Processing | FPGA-based Hardware Accelerator |
+| 🌐 AI-Aware NoC Router | Future Major VLSI Research Project |
+| 🤖 AI Accelerator | Hardware for Edge AI Applications |
 
 ---
 
-## 📫 Connect With Me
+# 🐍 Contribution Snake
 
-<p align="left">
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/Mrsuraj49/Mrsuraj49/output/github-contribution-grid-snake-dark.svg"/>
+
+</p>
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
 
 <a href="https://github.com/Mrsuraj49">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR-LINK">
+<a href="YOUR_LINKEDIN_URL">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="mailto:YOURMAIL@gmail.com">
+<a href="mailto:YOUR_EMAIL@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
@@ -137,6 +171,8 @@
 
 <div align="center">
 
-### ⭐ "Designing today's hardware for tomorrow's technology."
+## ⭐ Designing today's hardware for tomorrow's technology.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=120&section=footer"/>
 
 </div>

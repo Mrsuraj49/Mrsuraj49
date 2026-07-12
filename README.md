@@ -157,7 +157,7 @@ Current Goal:
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/suraj-kuila-54896428b)">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 

@@ -111,7 +111,7 @@ Current Goal:
 
 <p align="center">
 
-[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_USER_ID&cover_image=true&theme=default&show_offline=false)](https://spotify-github-profile.kittinanx.com)
+[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31mehfrq54ajntbime22w77aq6fm?si=7e6ff9e473ec4233&cover_image=true&theme=default&show_offline=false)](https://spotify-github-profile.kittinanx.com)
 
 </p>
 

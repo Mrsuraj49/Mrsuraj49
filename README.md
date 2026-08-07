@@ -65,25 +65,17 @@ Current Goal:
 
 ---
 
-# 📊 GitHub Statistics
+# 🚀 Featured Projects
 
-<p align="center">
+| Project | Description |
+|---------|-------------|
+| ⚡ ACE-ERCPAA | Adaptive Configurable Error-Aware Approximate Adder |
+| 📡 2.4 GHz LNA | Low Noise Amplifier using Keysight ADS |
+| 🔒 Secure Image Processing | FPGA-based Hardware Accelerator |
+| 🌐 AI-Aware NoC Router | Future Major VLSI Research Project |
+| 🤖 AI Accelerator | Hardware for Edge AI Applications |
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mrsuraj49&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Mrsuraj49&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mrsuraj49&theme=tokyo-night&hide_border=true"/>
-
-</p>
 
 ---
 
@@ -127,25 +119,7 @@ Current Goal:
 
 ---
 
-# 🚀 Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| ⚡ ACE-ERCPAA | Adaptive Configurable Error-Aware Approximate Adder |
-| 📡 2.4 GHz LNA | Low Noise Amplifier using Keysight ADS |
-| 🔒 Secure Image Processing | FPGA-based Hardware Accelerator |
-| 🌐 AI-Aware NoC Router | Future Major VLSI Research Project |
-| 🤖 AI Accelerator | Hardware for Edge AI Applications |
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Mrsuraj49/Mrsuraj49/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
 
 ---
 
